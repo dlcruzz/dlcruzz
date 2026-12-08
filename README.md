@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="img/banner.png" alt="Danilo Lima Cruz, desenvolvedor Full Stack e fundador da Zinkra Software & Tecnologia" width="100%" />
+<a href="https://www.zinkra.com.br"><img src="img/eu-no-site.jpg" alt="Danilo Lima Cruz, desenvolvedor e fundador da Zinkra Software & Tecnologia" width="100%" /></a>
+
 
 <a href="https://www.linkedin.com/in/danilo-lima-cruz-828244234/"><img src="https://img.shields.io/badge/LinkedIn-15C45A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://wa.me/5511934259549"><img src="https://img.shields.io/badge/WhatsApp-15C45A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
